@@ -1,0 +1,86 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #0f172a;
+  color: white;
+}
+
+/* Layout */
+.container {
+  display: flex;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 220px;
+  background: #020617;
+  padding: 20px;
+  height: 100vh;
+}
+
+.sidebar h2 {
+  color: #38bdf8;
+}
+
+/* Sidebar items */
+.sidebar p {
+  padding: 10px;
+  cursor: pointer;
+  border-radius: 6px;
+  color: #94a3b8;
+}
+
+.sidebar p:hover {
+  background: #1e293b;
+}
+
+/* ACTIVE TAB */
+.active {
+  background: linear-gradient(90deg, #06b6d4, #3b82f6);
+  color: white !important;
+  box-shadow: 0 0 10px #06b6d4;
+}
+
+/* Main */
+.main {
+  flex: 1;
+  padding: 20px;
+}
+
+/* Button */
+.add-btn {
+  background: linear-gradient(90deg, #22c55e, #4ade80);
+  border: none;
+  padding: 10px 15px;
+  color: black;
+  font-weight: bold;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* Table */
+table {
+  width: 100%;
+  margin-top: 20px;
+  border-collapse: collapse;
+  background: #020617;
+}
+
+th {
+  background: #1e293b;
+  color: #38bdf8;
+}
+
+td, th {
+  padding: 10px;
+  border-bottom: 1px solid #334155;
+}
+
+/* Cards (Analytics) */
+.card {
+  background: #020617;
+  padding: 20px;
+  margin: 10px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px #0ea5e9;
+}
